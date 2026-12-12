@@ -1,7 +1,28 @@
-django-postal
-=============
+django-address-formats
+======================
 
-(Based upon http://github.com/mthornhill/django-postal)
+Localized postal address forms for Django.
+
+This is a friendly fork of `django-postal <https://github.com/mthornhill/django-postal>`_
+by Michael Thornhill. Many thanks to him and to everyone who contributed to it
+(see ``CONTRIBUTORS``).
+
+The fork exists because the original is no longer maintained on PyPI; this one
+keeps it working with current versions of Python and Django. The license (MIT)
+and the original copyright are unchanged.
+
+django-address-formats is used by `LFS <https://github.com/diefenbach/django-lfs>`_
+(Lightning Fast Shop), but it does not depend on it and works in any Django project.
+
+Install it with::
+
+    pip install django-address-formats
+
+The import package and the ``INSTALLED_APPS`` entry are still ``postal``.
+
+Up to version 1.0.0 the package was published as ``lfs-postal``. If your requirements
+pin ``lfs-postal``, replace it with ``django-address-formats``; nothing else
+changes.
 
 .. WARNING::
    This project is in ALPHA mode and the API is in flux.
@@ -111,6 +132,13 @@ the field is required or not, e.g.::
 
 BUILD HISTORY
 =============
+
+2.0.0
+Renamed the distribution from lfs-postal to django-address-formats. The code,
+the import package ``postal`` and the settings are unchanged.
+
+1.0.0
+Published as lfs-postal, with support for Django 5.2.
 
 0.9.6
 Remove django-piston requirement

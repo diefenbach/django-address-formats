@@ -3,8 +3,8 @@ requires = ["setuptools>=77,<81"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "lfs-postal"
-version = "1.0.0"
+name = "django-address-formats"
+version = "2.0.0"
 description = "A Django app for l10n of postal addresses."
 readme = "README.rst"
 license = "MIT"
@@ -27,6 +27,7 @@ dependencies = [
 ]
 
 [project.urls]
+# Points to the current repository until it is renamed to django-address-formats.
 Source = "https://github.com/diefenbach/django-postal"
 
 [tool.setuptools.packages.find]
