@@ -4,31 +4,23 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lfs-postal"
-version = "1.0.0"
-description = "A Django app for l10n of postal addresses."
+version = "1.1.0"
+description = "Transition package: lfs-postal is now django-address-formats."
 readme = "README.rst"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Michael Thornhill" }]
 maintainers = [{ name = "Kai Diefenbach" }]
-keywords = ["django", "postal", "address"]
 classifiers = [
-    "Environment :: Web Environment",
+    "Development Status :: 7 - Inactive",
     "Framework :: Django",
-    "Framework :: Django :: 5.2",
-    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
 ]
 requires-python = ">=3.12"
-dependencies = [
-    "Django>=5.2,<6",
-    "django-countries>=9.1,<10",
-    "django-localflavor>=5.1,<6",
-]
+dependencies = ["django-address-formats>=2,<3"]
 
 [project.urls]
 Source = "https://github.com/diefenbach/django-postal"
 
-[tool.setuptools.packages.find]
-where = ["src"]
-include = ["postal*"]
+[tool.setuptools]
+packages = []
