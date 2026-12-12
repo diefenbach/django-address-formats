@@ -1,0 +1,19 @@
+HISTORY
+=======
+
+2.0.0 (2026-12-12)
+==================
+
+Changed
+
+* Renamed from lfs-postal to django-address-formats. The code, the import package and the ``INSTALLED_APPS``
+  entry (``postal``) stay the same. Replace ``lfs-postal`` with ``django-address-formats`` in your requirements;
+  with pip, uninstall lfs-postal first, otherwise removing it deletes the ``postal`` app (see the README).
+
+1.0.0 (2026-11-26)
+==================
+
+Added
+
+* First release on PyPI, as lfs-postal: a friendly fork of django-postal by Michael Thornhill, packaged with
+  ``pyproject.toml`` for Python 3.12+ and Django 5.2.
