@@ -22,7 +22,13 @@ The import package and the ``INSTALLED_APPS`` entry are still ``postal``.
 
 Up to version 1.0.0 the package was published as ``lfs-postal``. If your requirements
 pin ``lfs-postal``, replace it with ``django-address-formats``; nothing else
-changes.
+changes. Both contain the same ``postal`` files, so with pip uninstall the old
+one first, otherwise removing it deletes the app::
+
+    pip uninstall lfs-postal
+    pip install django-address-formats
+
+uv handles the switch without this step.
 
 .. WARNING::
    This project is in ALPHA mode and the API is in flux.
