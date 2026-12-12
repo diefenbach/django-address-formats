@@ -28,7 +28,7 @@ dependencies = [
 
 [project.urls]
 # Points to the current repository until it is renamed to django-address-formats.
-Source = "https://github.com/diefenbach/django-postal"
+Source = "https://github.com/diefenbach/django-address-formats"
 
 [tool.setuptools.packages.find]
 where = ["src"]
